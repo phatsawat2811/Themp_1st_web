@@ -1,0 +1,4 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="180" height="180" rx="30" ry="30" style="fill:none;stroke:black;stroke-width:15;" />
+  <text x="50%" y="55%" font-family="Arial, sans-serif" font-weight="bold" font-size="80" text-anchor="middle" dominant-baseline="middle" fill="black">DC2</text>
+</svg>
